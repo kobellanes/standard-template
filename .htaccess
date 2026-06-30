@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteBase /standard-template
+RewriteCond %{REQUEST_URI}  !(\.xml|\.php|\.py|\.html|\.png|\.jpg|\.webp|\.gif|\.jpeg|\.svg|\.scss|\.map|\.download|\.zip|\.rar|\.tar|\.css|\.svg|\.js|\.jsx|\.json|\.min|\.pdf|\.eot|\.ttf|\.woff|\.woff2|\.mp3|\.mp4|\.wmv|\.ico|\.csv|\.docx|\.xlsx|\.pptx)$
+RewriteRule (.*) routes.php [QSA,L]
